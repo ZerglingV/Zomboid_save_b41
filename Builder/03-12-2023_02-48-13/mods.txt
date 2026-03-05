@@ -1,0 +1,25 @@
+VERSION = 1,
+
+mods
+{
+	mod = blkt_invtrack,
+	mod = bigprogressbar,
+	mod = CombatText,
+	mod = Easily Find The Key,
+	mod = Easily_Find_The_Switch,
+	mod = GenRange,
+	mod = GeneratorTimeRemaining,
+	mod = HowMuchFuel,
+	mod = MiniHealthPanel,
+	mod = modoptions,
+	mod = REORDER_THE_HOTBAR,
+	mod = simpleStatus,
+	mod = ShowSkillXpGain,
+	mod = TheStar,
+	mod = SkillRecoveryJournal,
+	mod = Weapon Condition Indicator_CN,
+}
+
+maps
+{
+}
